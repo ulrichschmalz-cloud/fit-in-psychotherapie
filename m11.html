@@ -1,0 +1,2356 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M11 – Fit in … Psychotherapie</title><style>
+:root{--pet:#1f5f6b;--pet-l:#e6f0f1;--acc:#c8782a;--acc-l:#fbf1e6;--ok:#2e7d4f;--bad:#b3261e;--grey:#5b6670;--line:#c9d3d6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d2527;background:#f6f9f9;line-height:1.5}
+header{background:var(--pet);color:#fff;padding:14px 18px}header a{color:#fff;text-decoration:none}header .t{font-weight:700;font-size:1.15rem}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:.9rem}nav a{opacity:.9}nav a:hover{text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:18px}h1{color:var(--pet);font-size:1.5rem;margin:.3em 0}h2{color:var(--pet);font-size:1.15rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.tag{display:inline-block;font-size:.75rem;color:var(--acc);border:1px solid var(--acc);border-radius:20px;padding:0 8px;margin-left:6px}
+.opt{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:6px;cursor:pointer}.opt:hover{background:var(--pet-l)}
+.opt.ok{background:#e3f3e9}.opt.bad{background:#fbe5e3}.opt input{margin-top:5px}
+button{background:var(--pet);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:.95rem;cursor:pointer;margin:4px 4px 0 0}
+button.sec{background:#fff;color:var(--pet);border:1px solid var(--pet)}button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.fb{margin-top:8px;padding:8px 10px;border-radius:6px;font-size:.93rem}.fb.ok{background:#e3f3e9;color:var(--ok)}.fb.bad{background:#fbe5e3;color:var(--bad)}
+.merk{background:var(--acc-l);border-left:4px solid var(--acc);padding:10px 12px;border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;color:inherit;text-decoration:none}
+.grid a:hover{border-color:var(--pet)}.nr{color:var(--acc);font-weight:700}.small{font-size:.85rem;color:var(--grey)}
+.timer{position:sticky;top:0;background:var(--pet);color:#fff;padding:8px 12px;border-radius:8px;font-weight:700;display:flex;justify-content:space-between;z-index:5}
+.flip{min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.05rem;cursor:pointer;background:#fff}
+details summary{cursor:pointer;color:var(--pet);font-weight:600}footer{text-align:center;color:var(--grey);font-size:.8rem;padding:24px}
+.result{font-size:1.1rem}.clover{font-size:2.4rem;color:#2e8b57;text-align:center}
+</style></head>
+<body><header><a class="t" href="index.html">Fit in … Psychotherapie</a><nav><a href="index.html">Start</a><a href="lernkarten.html">Lernkarten</a><a href="faelle.html">Fälle</a><a href="probeklausur.html">Probeklausur</a><a href="videos.html">Videos</a><a href="werkzeuge.html">Werkzeuge</a></nav></header>
+<main></main>
+<footer>Ulrich Schmalz, StD · Stand Dezember 2026 · Vorbereitung auf die Kenntnisüberprüfung HP (Psychotherapie) · keine Datenspeicherung außer lokalem Lernstand im Browser</footer>
+<script>// Fragen und Inhalte – Fit in … Psychotherapie (Ulrich Schmalz, StD)
+window.FIP = {
+ "modules": [
+  {
+   "nr": 1,
+   "titel": "Rechtliche Grundlagen I: Heilpraktikergesetz und Überprüfung",
+   "merksatz": "Die Überprüfung ist keine Fachprüfung im engeren Sinn, sondern Gefahrenabwehr: Geprüft wird, ob von Ihrer Tätigkeit eine Gefahr für Patientinnen, Patienten oder die Bevölkerung ausgeht.",
+   "ziele": [
+    "den rechtlichen Rahmen der sektoralen Heilpraktikererlaubnis erklären",
+    "Zweck und Ablauf der Kenntnisüberprüfung als Gefahrenabwehr begründen",
+    "Befugnisse und Grenzen der Tätigkeit benennen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Heilpraktiker+Psychotherapie+Heilpraktikergesetz+Prüfung",
+   "qs": [
+    {
+     "id": "m01-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welches Mindestalter verlangt die Erste Durchführungsverordnung zum Heilpraktikergesetz für die Erteilung der Erlaubnis?",
+     "opts": [
+      "30 Jahre",
+      "25 Jahre",
+      "21 Jahre",
+      "18 Jahre",
+      "23 Jahre"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "§ 2 Abs. 1 der 1. DVO: Die Erlaubnis wird versagt, wenn die antragstellende Person das 25. Lebensjahr noch nicht vollendet hat."
+    },
+    {
+     "id": "m01-2",
+     "lvl": "A",
+     "typ": "N",
+     "stem": "Welche Aussage über eine Heilpraktikerin, beschränkt auf das Gebiet der Psychotherapie, trifft NICHT zu?",
+     "opts": [
+      "Sie darf keine verschreibungspflichtigen Arzneimittel verordnen.",
+      "Sie unterliegt Sorgfaltspflichten aus dem Behandlungsvertrag.",
+      "Sie darf die Berufsbezeichnung „Psychotherapeutin“ ohne Zusatz führen.",
+      "Sie darf eine Patientin mit einer Depression psychotherapeutisch behandeln.",
+      "Sie muss bei Hinweisen auf körperliche Ursachen auf eine ärztliche Abklärung hinwirken."
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Die Bezeichnung „Psychotherapeut/in“ ist nach dem Psychotherapeutengesetz geschützt; zulässig ist „Heilpraktikerin, beschränkt auf das Gebiet der Psychotherapie“."
+    },
+    {
+     "id": "m01-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche Ziele verfolgt die Kenntnisüberprüfung beim Gesundheitsamt? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Prüfung der wissenschaftlichen Wirksamkeit des geplanten Therapieverfahrens",
+      "Nachweis einer abgeschlossenen Psychotherapeutenausbildung",
+      "Feststellen, ob von der Tätigkeit eine Gefahr für die Gesundheit der Bevölkerung oder der Patienten ausgeht",
+      "Zulassung zur Abrechnung mit gesetzlichen Krankenkassen",
+      "Feststellen, ob die antragstellende Person die Grenzen ihrer Kompetenz erkennt und rechtzeitig an Ärztinnen/Ärzte verweist"
+     ],
+     "ans": [
+      2,
+      4
+     ],
+     "letters": "CE",
+     "expl": "Die Überprüfung dient der Gefahrenabwehr; zentral ist, dass Grenzen erkannt und Patienten rechtzeitig weitergeleitet werden."
+    },
+    {
+     "id": "m01-4",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Seit wann gelten die bundeseinheitlichen Leitlinien des BMG zur Überprüfung von Heilpraktikeranwärterinnen und -anwärtern?",
+     "opts": [
+      "2009",
+      "2018",
+      "2023",
+      "1939",
+      "1993"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Die Leitlinien vom 07.12.2017 (BAnz AT 22.12.2017 B5) sind seit dem 22.03.2018 anzuwenden."
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Rechtliche Grundlagen II: Behandlungsvertrag, Schweigepflicht, Unterbringung",
+   "merksatz": "Bei akuter Selbst- oder Fremdgefährdung hat der Schutz des Lebens Vorrang vor der Verschwiegenheit (§ 34 StGB): Notruf 112, Polizei 110.",
+   "ziele": [
+    "Pflichten aus dem Behandlungsvertrag (§§ 630a ff. BGB) anwenden",
+    "Grenzen und Durchbrechung der Schweigepflicht begründen",
+    "öffentlich-rechtliche und zivilrechtliche Unterbringung unterscheiden"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Heilpraktiker+Psychotherapie+Schweigepflicht+Unterbringung+PsychKG",
+   "qs": [
+    {
+     "id": "m02-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche Rechtsgrundlage regelt in Baden-Württemberg die öffentlich-rechtliche Unterbringung psychisch kranker Menschen?",
+     "opts": [
+      "Heilpraktikergesetz",
+      "Psychisch-Kranken-Hilfe-Gesetz (PsychKHG BW)",
+      "§ 630a BGB",
+      "§ 1831 BGB",
+      "Infektionsschutzgesetz"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Die öffentlich-rechtliche Unterbringung ist Ländersache; in BW gilt das PsychKHG. § 1831 BGB regelt die zivilrechtliche Unterbringung."
+    },
+    {
+     "id": "m02-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Aussagen zur Patientenakte treffen zu? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Patientinnen und Patienten haben grundsätzlich ein Recht auf Einsicht.",
+      "Die Dokumentation ersetzt das Aufklärungsgespräch.",
+      "Sie ist grundsätzlich 10 Jahre nach Abschluss der Behandlung aufzubewahren.",
+      "Nachträgliche Änderungen dürfen ohne Kennzeichnung erfolgen.",
+      "Eine Dokumentation ist nur bei gesetzlich Versicherten nötig."
+     ],
+     "ans": [
+      0,
+      2
+     ],
+     "letters": "AC",
+     "expl": "§ 630f Abs. 3 und § 630g BGB; Änderungen müssen erkennbar bleiben, Aufklärung erfolgt mündlich."
+    },
+    {
+     "id": "m02-3",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Verschwiegenheit von Heilpraktikern (Psychotherapie) trifft NICHT zu?",
+     "opts": [
+      "Sie kann bei rechtfertigendem Notstand durchbrochen werden.",
+      "Heilpraktiker haben im Strafverfahren ein Zeugnisverweigerungsrecht wie Ärztinnen und Ärzte.",
+      "Eine Einwilligung der Patientin entbindet von der Verschwiegenheit.",
+      "Die Pflicht ergibt sich u. a. aus dem Behandlungsvertrag.",
+      "Gesundheitsdaten sind nach der DSGVO besonders geschützt."
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Heilpraktiker sind in § 53 StPO nicht aufgeführt und haben daher kein Zeugnisverweigerungsrecht."
+    },
+    {
+     "id": "m02-4",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Was setzt die zivilrechtliche Unterbringung durch einen Betreuer voraus?",
+     "opts": [
+      "Eine Anordnung durch die behandelnde Heilpraktikerin",
+      "Die Minderjährigkeit der betroffenen Person",
+      "Ausschließlich eine Fremdgefährdung",
+      "Die bloße Zustimmung des Gesundheitsamts",
+      "Die Genehmigung des Betreuungsgerichts (bei Gefahr im Verzug unverzüglich nachzuholen)"
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "§ 1831 BGB: Unterbringung zum Wohl der betreuten Person nur mit Genehmigung des Betreuungsgerichts."
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "titel": "Psychopathologischer Befund nach dem AMDP-System",
+   "merksatz": "Erst beschreiben, dann deuten: In der mündlichen Überprüfung zählt, ob Sie Symptome korrekt benennen, bevor Sie eine Diagnose nennen.",
+   "ziele": [
+    "Symptome fachsprachlich korrekt benennen und den Merkmalsbereichen zuordnen",
+    "einen strukturierten psychopathologischen Befund mündlich vortragen",
+    "Beschreibung und Deutung trennen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Psychopathologischer+Befund+AMDP+Erklärung",
+   "qs": [
+    {
+     "id": "m03-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Zu welchem Merkmalsbereich gehört der Gedankenentzug im AMDP-System?",
+     "opts": [
+      "Sinnestäuschungen",
+      "Ich-Störungen",
+      "Formale Denkstörungen",
+      "Befürchtungen und Zwänge",
+      "Wahn"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Gedankenentzug, -eingebung und -ausbreitung sind Ich-Störungen (Störung der Meinhaftigkeit des Denkens)."
+    },
+    {
+     "id": "m03-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Ein Patient springt mit Rededrang von Thema zu Thema, lässt sich von äußeren Reizen ablenken und verliert das Ziel des Gesprächs. Welche formale Denkstörung liegt vor?",
+     "opts": [
+      "Umständlichkeit",
+      "Perseveration",
+      "Ideenflucht",
+      "Neologismen",
+      "Gedankensperrung"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Ideenflucht: beschleunigtes Denken mit ständig wechselndem Ziel, typisch für die Manie."
+    },
+    {
+     "id": "m03-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche der folgenden sind quantitative Bewusstseinsstörungen? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Bewusstseinsverschiebung",
+      "Somnolenz",
+      "Derealisation",
+      "Bewusstseinseinengung",
+      "Sopor"
+     ],
+     "ans": [
+      1,
+      4
+     ],
+     "letters": "BE",
+     "expl": "Quantitativ: Benommenheit, Somnolenz, Sopor, Koma. Einengung und Verschiebung sind qualitative Störungen."
+    },
+    {
+     "id": "m03-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zum Wahn trifft NICHT zu?",
+     "opts": [
+      "Schuld- und Verarmungswahn sind typisch für schwere depressive Episoden mit psychotischen Symptomen.",
+      "Ein Wahn lässt sich durch logische Gegenargumente in der Regel auflösen.",
+      "Größenwahn kann bei einer Manie auftreten.",
+      "Bei der Wahnwahrnehmung erhält eine reale Wahrnehmung eine abnorme Bedeutung.",
+      "Wahn ist eine unkorrigierbare Überzeugung mit subjektiver Gewissheit."
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Unkorrigierbarkeit ist ein Kernkriterium des Wahns; Diskutieren verstärkt eher die Abwehr."
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "titel": "Diagnostik und Klassifikation (ICD-10-GM, Kapitel V)",
+   "merksatz": "Organisch vor funktionell: Jede neue psychische Symptomatik muss ärztlich auf körperliche Ursachen abgeklärt werden.",
+   "ziele": [
+    "die Hauptgruppen F0–F9 sicher zuordnen",
+    "den diagnostischen Prozess inkl. ärztlicher Abklärung beschreiben",
+    "die Schichtenregel anwenden"
+   ],
+   "video": "https://www.youtube.com/results?search_query=ICD-10+Kapitel+F+Überblick+Heilpraktiker+Psychotherapie",
+   "qs": [
+    {
+     "id": "m04-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche Störungen fasst die ICD-10-Gruppe F4 zusammen?",
+     "opts": [
+      "Persönlichkeits- und Verhaltensstörungen",
+      "Neurotische, Belastungs- und somatoforme Störungen",
+      "Schizophrenie und wahnhafte Störungen",
+      "Organische psychische Störungen",
+      "Affektive Störungen"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "F4 = neurotische, Belastungs- und somatoforme Störungen (F40–F48)."
+    },
+    {
+     "id": "m04-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Welches Verfahren ist ein Screening für Demenz?",
+     "opts": [
+      "Mini-Mental-Status-Test (MMST)",
+      "BDI-II",
+      "PHQ-9",
+      "Y-BOCS",
+      "AUDIT"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "MMST, DemTect und Uhrentest sind Demenz-Screenings; BDI-II/PHQ-9 erfassen Depressivität."
+    },
+    {
+     "id": "m04-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche Zuordnungen zur ICD-10 sind korrekt? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Panikstörung – F32",
+      "ADHS – F60",
+      "Emotional instabile Persönlichkeitsstörung – F60",
+      "Anorexia nervosa – F50",
+      "Alkoholabhängigkeit – F20"
+     ],
+     "ans": [
+      2,
+      3
+     ],
+     "letters": "CD",
+     "expl": "ADHS F90, Panikstörung F41.0, Alkoholabhängigkeit F10.2."
+    },
+    {
+     "id": "m04-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Schichtenregel trifft NICHT zu?",
+     "opts": [
+      "Organische Ursachen werden vor allen anderen geprüft.",
+      "Substanzbedingte Störungen werden vor primär psychotischen geprüft.",
+      "Bei Depression im Alter sind z. B. Schilddrüse und Demenz mitzubedenken.",
+      "Die ärztliche Abklärung ist Teil der Diagnostik.",
+      "Eine neurotische Diagnose hat Vorrang vor einer organischen, wenn der Patient dies wünscht."
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "Die Reihenfolge richtet sich nach Gefährdung und Logik der Diagnostik, nicht nach Wünschen."
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "titel": "Organische psychische Störungen (F0): Demenz und Delir",
+   "merksatz": "Akuter Beginn + schwankender Verlauf + Bewusstseinsstörung = Delir = Notfall.",
+   "ziele": [
+    "Demenzformen unterscheiden",
+    "ein Delir als Notfall erkennen",
+    "Pseudodemenz bei Depression abgrenzen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Delir+Demenz+Unterschied+Heilpraktiker+Psychotherapie",
+   "qs": [
+    {
+     "id": "m05-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welches Zeitkriterium nennt die ICD-10 für die Diagnose einer Demenz?",
+     "opts": [
+      "6 Monate",
+      "2 Wochen",
+      "2 Jahre",
+      "1 Monat",
+      "3 Monate"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Die Symptome müssen mindestens 6 Monate bestehen."
+    },
+    {
+     "id": "m05-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Merkmale sind typisch für ein Delir? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Auftreten ausschließlich im Alkoholentzug",
+      "Durchgehend ungestörtes Bewusstsein",
+      "Schleichender Beginn über Jahre",
+      "Störung von Bewusstsein und Aufmerksamkeit",
+      "Plötzlicher Beginn mit schwankendem Verlauf"
+     ],
+     "ans": [
+      3,
+      4
+     ],
+     "letters": "DE",
+     "expl": "Delir: akut, fluktuierend, Bewusstseins- und Aufmerksamkeitsstörung; viele mögliche Auslöser."
+    },
+    {
+     "id": "m05-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Eine 78-Jährige ist seit zwei Tagen nachts unruhig, verkennt ihre Tochter, sieht „Tiere an der Wand“ und ist tagsüber schläfrig. Sie nimmt seit Kurzem ein neues Medikament wegen eines Harnwegsinfekts. Welche Verdachtsdiagnose liegt am nächsten?",
+     "opts": [
+      "Depressive Episode mit psychotischen Symptomen",
+      "Schizophrenie",
+      "Spezifische Phobie",
+      "Delir",
+      "Alzheimer-Demenz"
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Akuter Beginn, Fluktuation, Desorientierung, optische Halluzinationen und Infekt/Medikation sprechen für ein Delir."
+    },
+    {
+     "id": "m05-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welches Merkmal passt NICHT zur Lewy-Körper-Demenz?",
+     "opts": [
+      "Typischer Beginn vor dem 30. Lebensjahr",
+      "Besondere Empfindlichkeit gegenüber Neuroleptika",
+      "Schwankende kognitive Leistungen",
+      "Wiederkehrende visuelle Halluzinationen",
+      "Parkinson-Symptome"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Demenzen beginnen ganz überwiegend im höheren Lebensalter."
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "titel": "Störungen durch psychotrope Substanzen (F1)",
+   "merksatz": "Alkohol- und Benzodiazepinentzug können lebensgefährlich sein – Entzug gehört in ärztliche Hand.",
+   "ziele": [
+    "die Kriterien des Abhängigkeitssyndroms anwenden",
+    "lebensbedrohliche Entzugs- und Intoxikationszustände erkennen",
+    "motivierende Gesprächsführung beschreiben"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Alkoholabhängigkeit+Entzug+Delirium+tremens+Wernicke+Korsakow",
+   "qs": [
+    {
+     "id": "m06-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Wie viele der sechs ICD-10-Kriterien müssen für ein Abhängigkeitssyndrom mindestens erfüllt sein?",
+     "opts": [
+      "eins",
+      "sechs",
+      "drei",
+      "zwei",
+      "vier"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Mindestens drei Kriterien gleichzeitig während des letzten Jahres."
+    },
+    {
+     "id": "m06-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Welche Symptomkombination ist typisch für eine Opioidintoxikation?",
+     "opts": [
+      "Ataxie, Augenmuskelparesen, Verwirrtheit",
+      "Tremor, Schwitzen, Krampfanfall",
+      "Ideenflucht, Euphorie, Logorrhoe",
+      "Mydriasis, Hyperthermie, Tachykardie",
+      "Miosis, Atemdepression, Bewusstseinsstörung"
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "Die Trias Miosis – Atemdepression – Bewusstseinsstörung ist klassisch."
+    },
+    {
+     "id": "m06-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche Symptome sind typisch für eine Wernicke-Enzephalopathie? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Logorrhoe",
+      "Gang- und Standataxie",
+      "Miosis",
+      "Augenbewegungsstörungen",
+      "Vermehrter Speichelfluss"
+     ],
+     "ans": [
+      1,
+      3
+     ],
+     "letters": "BD",
+     "expl": "Klassische Trias: Augenbewegungsstörungen, Ataxie, Verwirrtheit."
+    },
+    {
+     "id": "m06-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Ein 52-jähriger alkoholabhängiger Patient möchte „ab heute zu Hause kalt aufhören“. Welches Vorgehen ist NICHT angemessen?",
+     "opts": [
+      "Den Entzug ohne ärztliche Begleitung mit Entspannungsübungen begleiten",
+      "Auf mögliche Krampfanfälle und ein Delir hinweisen",
+      "Selbsthilfegruppen für die Nachsorge benennen",
+      "Motivierende Gesprächsführung nutzen",
+      "Einen ärztlich begleiteten qualifizierten Entzug empfehlen"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Ein Alkoholentzug kann lebensbedrohlich verlaufen und gehört in ärztliche Begleitung."
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "titel": "Schizophrenie und wahnhafte Störungen (F2)",
+   "merksatz": "Imperative Stimmen oder Fremdbeeinflussungserleben mit Handlungsdruck: Gefährdung abklären und psychiatrische Behandlung veranlassen.",
+   "ziele": [
+    "Erst- und Zweitrangsymptome sowie Grundsymptome zuordnen",
+    "Subtypen und verwandte Störungen unterscheiden",
+    "Gefährdung und Kontraindikationen erkennen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Schizophrenie+Symptome+Kurt+Schneider+Erstrangsymptome",
+   "qs": [
+    {
+     "id": "m07-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Wie lange müssen die Symptome nach ICD-10 mindestens bestehen, um eine Schizophrenie zu diagnostizieren?",
+     "opts": [
+      "6 Monate",
+      "2 Wochen",
+      "1 Woche",
+      "1 Monat",
+      "2 Jahre"
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "ICD-10: mindestens ein Monat; kürzere Verläufe werden z. B. als F23 kodiert."
+    },
+    {
+     "id": "m07-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Phänomene sind Symptome 1. Ranges nach Kurt Schneider? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Kommentierende Stimmen",
+      "Ratlosigkeit",
+      "Affektverflachung",
+      "Ambivalenz",
+      "Gedankenausbreitung"
+     ],
+     "ans": [
+      0,
+      4
+     ],
+     "letters": "AE",
+     "expl": "Ambivalenz zählt zu Bleulers Grundsymptomen, Ratlosigkeit zu den Symptomen 2. Ranges."
+    },
+    {
+     "id": "m07-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Ein 19-Jähriger zeigt seit Monaten einen Leistungsknick, läppisch-albernen Affekt, ungeordnetes Denken und enthemmtes Verhalten; Wahn und Halluzinationen sind wenig ausgeprägt. Welcher Subtyp liegt am nächsten?",
+     "opts": [
+      "Schizophrenes Residuum",
+      "Hebephrene Schizophrenie",
+      "Paranoide Schizophrenie",
+      "Schizophrenia simplex",
+      "Katatone Schizophrenie"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Hebephrenie: Beginn im Jugendalter, läppischer Affekt, formale Denkstörungen, Enthemmung."
+    },
+    {
+     "id": "m07-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Behandlung psychotischer Erkrankungen trifft NICHT zu?",
+     "opts": [
+      "Das Vulnerabilitäts-Stress-Modell erklärt das Zusammenwirken von Anfälligkeit und Belastung.",
+      "Hohe „Expressed Emotion“ in der Familie erhöht das Rückfallrisiko.",
+      "Psychoedukation ist Bestandteil der Behandlung.",
+      "In der akuten Phase ist tiefe Hypnose Methode der Wahl.",
+      "Das Suizidrisiko ist erhöht."
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Tiefe Trance und Hypnose sind in akuten psychotischen Phasen kontraindiziert."
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "titel": "Affektive Störungen (F3): Depression, Manie, bipolare Störung",
+   "merksatz": "Zwei Wochen, drei Hauptsymptome – der Schweregrad ergibt sich aus der Zahl der Symptome. Suizidalität immer aktiv ansprechen.",
+   "ziele": [
+    "Schweregrade der depressiven Episode bestimmen",
+    "Manie und Hypomanie unterscheiden",
+    "Erklärungsmodelle und Behandlungsansätze darstellen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Depression+ICD-10+Kriterien+Hauptsymptome+Schweregrad",
+   "qs": [
+    {
+     "id": "m08-1",
+     "lvl": "B",
+     "typ": "M2",
+     "stem": "Welche Symptome sind Hauptsymptome einer depressiven Episode nach ICD-10? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Schuldgefühle",
+      "Gedrückte Stimmung",
+      "Schlafstörungen",
+      "Appetitminderung",
+      "Interessen- und Freudlosigkeit"
+     ],
+     "ans": [
+      1,
+      4
+     ],
+     "letters": "BE",
+     "expl": "Hauptsymptome: gedrückte Stimmung, Interessen-/Freudlosigkeit, Antriebsminderung."
+    },
+    {
+     "id": "m08-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Welche Mindestdauer gilt für die Dysthymia?",
+     "opts": [
+      "2 Wochen",
+      "6 Monate",
+      "1 Jahr",
+      "2 Jahre",
+      "3 Monate"
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Dysthymia: chronische depressive Verstimmung über mindestens zwei Jahre."
+    },
+    {
+     "id": "m08-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Eine Patientin berichtet seit drei Wochen über gedrückte Stimmung, Interessenverlust, Antriebsmangel, Schuldgefühle, Früherwachen, Konzentrationsstörungen, Gewichtsverlust und den Gedanken, es wäre besser, nicht mehr da zu sein. Wahnsymptome bestehen nicht. Welche Diagnose trifft am ehesten zu?",
+     "opts": [
+      "Schwere depressive Episode ohne psychotische Symptome",
+      "Schwere depressive Episode mit psychotischen Symptomen",
+      "Leichte depressive Episode",
+      "Mittelgradige depressive Episode",
+      "Dysthymia"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Alle drei Hauptsymptome und fünf Zusatzsymptome, keine psychotischen Symptome – Suizidalität sofort abklären."
+    },
+    {
+     "id": "m08-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage über die Manie trifft NICHT zu?",
+     "opts": [
+      "Distanzlosigkeit und unüberlegte Geldausgaben kommen vor.",
+      "Das Schlafbedürfnis ist vermindert.",
+      "Ideenflucht ist häufig.",
+      "Die Stimmung kann auch gereizt sein.",
+      "Die Krankheitseinsicht ist typischerweise besonders ausgeprägt."
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "Typisch ist gerade eine fehlende Krankheitseinsicht."
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "titel": "Suizidalität und Krisenintervention",
+   "merksatz": "Fragen schützt: Suizidgedanken offen ansprechen. Fehlende Absprachefähigkeit bedeutet sofortige ärztliche Hilfe.",
+   "ziele": [
+    "Risikofaktoren und Warnzeichen benennen",
+    "Suizidalität im Gespräch offen abklären",
+    "akute Krisen sicher und rechtskonform managen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Suizidalität+erkennen+ansprechen+Pöldinger+Ringel+präsuizidales+Syndrom",
+   "qs": [
+    {
+     "id": "m09-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welcher Faktor gilt als stärkster Prädiktor für einen Suizid?",
+     "opts": [
+      "Verheiratet sein",
+      "Ein früherer Suizidversuch",
+      "Hoher Bildungsabschluss",
+      "Wohnort in einer Großstadt",
+      "Weibliches Geschlecht"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Frühere Suizidversuche erhöhen das Risiko am deutlichsten."
+    },
+    {
+     "id": "m09-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Elemente gehören zum präsuizidalen Syndrom nach Ringel? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Einengung",
+      "Gegen die eigene Person gerichtete Aggression",
+      "Ideenflucht",
+      "Logorrhoe",
+      "Größenideen"
+     ],
+     "ans": [
+      0,
+      1
+     ],
+     "letters": "AB",
+     "expl": "Ringel: Einengung, Aggressionsumkehr, Suizidphantasien."
+    },
+    {
+     "id": "m09-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Ein bisher sehr verzweifelter Patient wirkt plötzlich ruhig und gelöst, verschenkt persönliche Dinge und sagt Termine ab. Welche Einschätzung ist angemessen?",
+     "opts": [
+      "Typische, unbedenkliche Nebenwirkung eines Medikaments",
+      "Ausdruck einer Persönlichkeitsstörung ohne Konsequenz",
+      "Mögliches Entschlussstadium nach Pöldinger – Suizidalität direkt ansprechen und ggf. Notfallmaßnahmen einleiten",
+      "Zeichen guter Besserung – Termine können reduziert werden",
+      "Hinweis auf eine beginnende Manie ohne Handlungsbedarf"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Die „Ruhe vor dem Sturm“ kann einen gefassten Entschluss anzeigen."
+    },
+    {
+     "id": "m09-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Ein akut suizidaler Patient ist in Ihrer Praxis nicht absprachefähig. Was ist NICHT angemessen?",
+     "opts": [
+      "Ruhig und zugewandt bleiben",
+      "Ihn mit einem Termin für die nächste Woche nach Hause schicken",
+      "Notruf 112 bzw. Einweisung in eine Klinik veranlassen",
+      "Die Verschwiegenheit auf Grundlage des rechtfertigenden Notstands durchbrechen",
+      "Den Patienten nicht allein lassen"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Bei akuter Suizidalität ohne Absprachefähigkeit ist sofortige Hilfe nötig."
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "titel": "Angst- und Zwangsstörungen (F40–F42)",
+   "merksatz": "Erstmalige „Panikattacke“ mit Brustschmerz: zuerst an Herzinfarkt und Lungenembolie denken – ärztlich abklären lassen.",
+   "ziele": [
+    "Angststörungen nach ICD-10 unterscheiden",
+    "Zwangsstörung und Ich-Störung abgrenzen",
+    "Expositionsverfahren begründen und organische Ursachen bedenken"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Panikstörung+Agoraphobie+Zwangsstörung+Exposition+Reaktionsverhinderung",
+   "qs": [
+    {
+     "id": "m10-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Wie erleben Betroffene ihre Zwangsgedanken typischerweise?",
+     "opts": [
+      "Als angenehm und erwünscht",
+      "Als eigene, aber sich aufdrängende und unsinnige Gedanken",
+      "Als Stimmen, die von außen sprechen",
+      "Als von außen eingegeben",
+      "Als unkorrigierbare Gewissheit"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Zwangsgedanken werden als eigene Gedanken erkannt – anders als bei Ich-Störungen."
+    },
+    {
+     "id": "m10-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Welches Verfahren ist psychotherapeutisch Methode der Wahl bei einer Zwangsstörung?",
+     "opts": [
+      "Exposition mit Reaktionsverhinderung",
+      "Psychodrama",
+      "Freie Assoziation",
+      "Musiktherapie",
+      "Hypnose"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Exposition mit Reaktionsverhinderung ist am besten belegt."
+    },
+    {
+     "id": "m10-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche körperlichen Erkrankungen können Angstsymptome verursachen? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Hyperthyreose",
+      "Hypoglykämie",
+      "Kurzsichtigkeit",
+      "Karies",
+      "Psoriasis"
+     ],
+     "ans": [
+      0,
+      1
+     ],
+     "letters": "AB",
+     "expl": "Schilddrüsenüberfunktion und Unterzuckerung gehören zu den klassischen organischen Differenzialdiagnosen."
+    },
+    {
+     "id": "m10-4",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Ein 34-Jähriger erlebt seit vier Monaten wiederholt plötzlich Herzrasen, Atemnot und Todesangst für etwa zehn Minuten. Körperlich ist alles ärztlich abgeklärt. Inzwischen meidet er Busse und Kaufhäuser. Welche Diagnose liegt am nächsten?",
+     "opts": [
+      "Agoraphobie mit Panikstörung",
+      "Anpassungsstörung",
+      "Hypochondrische Störung",
+      "Soziale Phobie",
+      "Generalisierte Angststörung"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Panikattacken plus Vermeidung typischer agoraphobischer Situationen."
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "titel": "Belastungs-, dissoziative und somatoforme Störungen (F43–F45)",
+   "merksatz": "Eine Belastungsstörung braucht ein auslösendes Ereignis; eine somatoforme Diagnose braucht den ärztlichen Ausschluss körperlicher Ursachen.",
+   "ziele": [
+    "Belastungsreaktionen nach Zeitverlauf unterscheiden",
+    "dissoziative und somatoforme Störungen erklären",
+    "die Notwendigkeit ärztlicher Ausschlussdiagnostik begründen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=PTBS+Anpassungsstörung+somatoforme+Störung+Heilpraktiker+Psychotherapie",
+   "qs": [
+    {
+     "id": "m11-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Wann beginnt eine posttraumatische Belastungsstörung nach ICD-10 in der Regel?",
+     "opts": [
+      "Innerhalb von 24 Stunden",
+      "Frühestens nach 2 Jahren",
+      "In der Regel innerhalb von 6 Monaten nach dem Ereignis",
+      "Innerhalb einer Woche",
+      "Unabhängig von einem Ereignis"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Die PTBS folgt dem Trauma mit einer Latenz von Wochen bis Monaten, in der Regel innerhalb von 6 Monaten."
+    },
+    {
+     "id": "m11-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Symptome gehören zum Kern der PTBS? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Logorrhoe",
+      "Vermeidung von Reizen, die an das Trauma erinnern",
+      "Intrusionen und Flashbacks",
+      "Größenideen",
+      "Ideenflucht"
+     ],
+     "ans": [
+      1,
+      2
+     ],
+     "letters": "BC",
+     "expl": "Kern: Wiedererleben, Vermeidung, Übererregung."
+    },
+    {
+     "id": "m11-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Eine 45-Jährige klagt seit drei Jahren über wechselnde Beschwerden (Bauch, Rücken, Kribbeln, Übelkeit). Zahlreiche Arztbesuche ergaben keinen organischen Befund; sie lässt sich kaum beruhigen. Welche Diagnose liegt am nächsten?",
+     "opts": [
+      "Dissoziative Bewegungsstörung",
+      "Somatisierungsstörung",
+      "PTBS",
+      "Anpassungsstörung",
+      "Hypochondrische Störung"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Multiple, wechselnde Körperbeschwerden über mehr als zwei Jahre ohne Befund; bei der Hypochondrie steht die Überzeugung einer bestimmten schweren Krankheit im Vordergrund."
+    },
+    {
+     "id": "m11-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Anpassungsstörung trifft NICHT zu?",
+     "opts": [
+      "Sie kann sich in depressiver Stimmung äußern.",
+      "Sie setzt ein Ereignis außergewöhnlicher Bedrohung katastrophalen Ausmaßes voraus.",
+      "Sie beginnt in der Regel innerhalb eines Monats nach der Belastung.",
+      "Die Symptome dauern meist nicht länger als 6 Monate (Ausnahme: längere depressive Reaktion).",
+      "Auslöser können z. B. Trennung oder Arbeitsplatzverlust sein."
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Ein Ereignis katastrophalen Ausmaßes ist Voraussetzung der PTBS, nicht der Anpassungsstörung."
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "titel": "Essstörungen und nichtorganische Schlafstörungen (F50, F51)",
+   "merksatz": "Essstörungen sind auch körperlich lebensgefährlich – die ärztliche Mitbehandlung ist unverzichtbar.",
+   "ziele": [
+    "Anorexie und Bulimie nach ICD-10 unterscheiden",
+    "körperliche Gefahren erkennen und ärztliche Mitbehandlung begründen",
+    "Grundlagen der Insomniebehandlung beschreiben"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Anorexia+nervosa+Bulimie+Kriterien+ICD-10+Behandlung",
+   "qs": [
+    {
+     "id": "m12-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche BMI-Grenze nennt die ICD-10 für die Anorexia nervosa?",
+     "opts": [
+      "18,5 oder weniger",
+      "15 oder weniger",
+      "13 oder weniger",
+      "20 oder weniger",
+      "17,5 oder weniger"
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "ICD-10: BMI von 17,5 oder weniger (bzw. Gewicht mindestens 15 % unter dem erwarteten)."
+    },
+    {
+     "id": "m12-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche körperlichen Folgen sind bei einer Bulimie mit Erbrechen typisch? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Hyperthyreose",
+      "Vermehrung der roten Blutkörperchen",
+      "Bluthochdruck als Leitsymptom",
+      "Schäden am Zahnschmelz",
+      "Hypokaliämie mit Herzrhythmusstörungen"
+     ],
+     "ans": [
+      3,
+      4
+     ],
+     "letters": "DE",
+     "expl": "Kaliumverlust und Säureschäden an den Zähnen sind typische Folgen."
+    },
+    {
+     "id": "m12-3",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Empfehlung gehört NICHT zur psychotherapeutischen Behandlung einer Insomnie?",
+     "opts": [
+      "Entspannungsverfahren",
+      "Schlafhygiene",
+      "Schlafrestriktion",
+      "Einnahme rezeptpflichtiger Schlafmittel aus dem Vorrat von Bekannten",
+      "Stimuluskontrolle"
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Medikamente sind ärztlich zu verordnen; die Weitergabe fremder Arzneimittel ist gefährlich."
+    },
+    {
+     "id": "m12-4",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Eine 17-Jährige mit BMI 15,8, langsamem Puls, Schwindel und ausbleibender Menstruation hält sich für „zu dick“. Was hat Vorrang?",
+     "opts": [
+      "Abwarten bis zur Volljährigkeit",
+      "Sofortige ärztliche Abklärung, ggf. stationäre Behandlung; Sorgeberechtigte einbeziehen",
+      "Ausschließlich ambulante Gesprächstherapie bei der Heilpraktikerin",
+      "Hypnose zur Appetitsteigerung",
+      "Erstellung eines Ernährungsplans durch die Heilpraktikerin"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Bradykardie und niedriger BMI weisen auf eine körperliche Gefährdung hin."
+    }
+   ]
+  },
+  {
+   "nr": 13,
+   "titel": "Persönlichkeitsstörungen (F60–F61)",
+   "merksatz": "Eine Persönlichkeitsstörung ist ein überdauerndes Muster seit der Jugend – keine Diagnose aus einer einzelnen Krisensituation.",
+   "ziele": [
+    "allgemeine Kriterien von Persönlichkeitsstörungen anwenden",
+    "spezifische Persönlichkeitsstörungen unterscheiden",
+    "Behandlungsansätze für die Borderline-Störung nennen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Persönlichkeitsstörungen+Überblick+Cluster+Borderline+DBT",
+   "qs": [
+    {
+     "id": "m13-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Für welche Störung wurde die Dialektisch-Behaviorale Therapie (DBT) entwickelt?",
+     "opts": [
+      "Demenz",
+      "ADHS",
+      "Borderline-Persönlichkeitsstörung",
+      "Schizophrenie",
+      "Alkoholentzug"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Marsha Linehan entwickelte die DBT für chronisch suizidale Patientinnen mit Borderline-Störung."
+    },
+    {
+     "id": "m13-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Übermäßige Gewissenhaftigkeit, Perfektionismus, Rigidität und Pedanterie kennzeichnen die …",
+     "opts": [
+      "abhängige PS",
+      "dissoziale PS",
+      "histrionische PS",
+      "schizoide PS",
+      "anankastische PS"
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "Anankastisch = zwanghaft."
+    },
+    {
+     "id": "m13-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche Merkmale sind typisch für die emotional instabile Persönlichkeitsstörung vom Borderline-Typ? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Pedanterie und Rigidität",
+      "Anhaltende Gleichgültigkeit gegenüber Beziehungen",
+      "Starke Angst vor dem Verlassenwerden",
+      "Systematisierter Größenwahn mit Halluzinationen",
+      "Chronisches Gefühl innerer Leere"
+     ],
+     "ans": [
+      2,
+      4
+     ],
+     "letters": "CE",
+     "expl": "Gleichgültigkeit gegenüber Beziehungen passt zur schizoiden, Pedanterie zur anankastischen PS."
+    },
+    {
+     "id": "m13-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zu Persönlichkeitsstörungen allgemein trifft NICHT zu?",
+     "opts": [
+      "Es handelt sich um überdauernde Muster.",
+      "Mehrere Lebensbereiche sind betroffen.",
+      "Die Diagnose kann aufgrund eines einmaligen Verhaltens in einer akuten Krise gestellt werden.",
+      "Leidensdruck besteht bei Betroffenen und/oder ihrer Umgebung.",
+      "Sie beginnen in Kindheit oder Jugend."
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Gefordert ist ein überdauerndes Muster, nicht eine Momentaufnahme."
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "titel": "Kinder- und Jugendpsychiatrie (F7–F9)",
+   "merksatz": "Bei Kindern und Jugendlichen: Sorgeberechtigte einbeziehen, Entwicklungsalter beachten, fachärztlich abklären lassen.",
+   "ziele": [
+    "Intelligenzminderung, Entwicklungsstörungen und Verhaltensstörungen einordnen",
+    "ADHS-Kriterien anwenden",
+    "rechtliche Besonderheiten bei Minderjährigen beachten"
+   ],
+   "video": "https://www.youtube.com/results?search_query=ADHS+Autismus+Kinder+Jugendpsychiatrie+Überblick+ICD-10",
+   "qs": [
+    {
+     "id": "m14-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welcher IQ-Bereich entspricht einer leichten Intelligenzminderung nach ICD-10?",
+     "opts": [
+      "20–34",
+      "50–69",
+      "35–49",
+      "70–84",
+      "85–100"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "F70: IQ 50–69; 70–84 gilt als unterdurchschnittlich, nicht als Intelligenzminderung."
+    },
+    {
+     "id": "m14-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Aussagen zu ADHS nach ICD-10 treffen zu? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Symptome in mehreren Lebensbereichen",
+      "Beginn vor dem 7. Lebensjahr",
+      "Mindestdauer von 2 Wochen",
+      "Symptome ausschließlich in der Schule",
+      "Diagnose nur bei Jungen möglich"
+     ],
+     "ans": [
+      0,
+      1
+     ],
+     "letters": "AB",
+     "expl": "Gefordert sind früher Beginn, mindestens 6 Monate Dauer und situationsübergreifende Symptome."
+    },
+    {
+     "id": "m14-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Was kennzeichnet das Tourette-Syndrom?",
+     "opts": [
+      "Ausschließlich motorische Tics",
+      "Zwangshandlungen mit Ritualen",
+      "Multiple motorische Tics und mindestens ein vokaler Tic",
+      "Stottern",
+      "Elektiver Mutismus"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "F95.2: kombinierte vokale und multiple motorische Tics."
+    },
+    {
+     "id": "m14-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Enuresis trifft NICHT zu?",
+     "opts": [
+      "Verhaltenstherapeutische Verfahren (z. B. Klingelhose) sind wirksam.",
+      "Die Diagnose wird frühestens ab einem Entwicklungsalter von 5 Jahren gestellt.",
+      "Man unterscheidet primäre und sekundäre Formen.",
+      "Bestrafung ist die wirksamste Methode.",
+      "Organische Ursachen sind ärztlich auszuschließen."
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Bestrafung verstärkt Scham und Angst und ist kontraproduktiv."
+    }
+   ]
+  },
+  {
+   "nr": 15,
+   "titel": "Psychopharmakologie – Wirkungen erkennen, Grenzen wahren",
+   "merksatz": "Heilpraktiker/innen verordnen, dosieren und setzen keine Psychopharmaka ab – sie erkennen Nebenwirkungen und verweisen an die Ärztin oder den Arzt.",
+   "ziele": [
+    "Wirkstoffgruppen und typische Nebenwirkungen benennen",
+    "pharmakologische Notfälle erkennen",
+    "die eigene Rolle (keine Verordnung, kein Absetzen) begründen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Psychopharmaka+Überblick+Antidepressiva+Antipsychotika+Nebenwirkungen",
+   "qs": [
+    {
+     "id": "m15-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche Nebenwirkung ist typisch für trizyklische Antidepressiva?",
+     "opts": [
+      "Unterzuckerung",
+      "Anticholinerge Effekte wie Mundtrockenheit und Verstopfung",
+      "Tyraminbedingte hypertensive Krise",
+      "Agranulozytose als häufigste Nebenwirkung",
+      "Miosis"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Trizyklika blockieren muskarinerge Rezeptoren; die hypertensive Krise betrifft MAO-Hemmer."
+    },
+    {
+     "id": "m15-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Symptome kennzeichnen das maligne neuroleptische Syndrom? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Fieber",
+      "Muskelrigor",
+      "Euphorie",
+      "Bradykardie mit Unterkühlung",
+      "Miosis"
+     ],
+     "ans": [
+      0,
+      1
+     ],
+     "letters": "AB",
+     "expl": "Dazu kommen Bewusstseinsstörung, vegetative Instabilität und CK-Anstieg."
+    },
+    {
+     "id": "m15-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Ein Patient unter Lithium hat einen Magen-Darm-Infekt mit Erbrechen und Durchfall. Er entwickelt einen grobschlägigen Tremor, Gangunsicherheit und verwaschene Sprache. Was ist zu tun?",
+     "opts": [
+      "Ein Entspannungsverfahren anleiten",
+      "Verdacht auf Lithiumintoxikation: sofort ärztliche Hilfe bzw. Notruf",
+      "Abwarten – typische Anfangsnebenwirkung",
+      "Eine beginnende Manie behandeln",
+      "Dem Patienten raten, die Lithiumdosis zu verdoppeln"
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Flüssigkeitsverlust erhöht den Lithiumspiegel; die Symptome sprechen für eine Intoxikation."
+    },
+    {
+     "id": "m15-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zu Benzodiazepinen trifft NICHT zu?",
+     "opts": [
+      "Sie haben ein Abhängigkeitspotenzial.",
+      "Im Alter steigt die Sturzgefahr.",
+      "Mit Alkohol verstärkt sich die Atemdepression.",
+      "Abruptes Absetzen nach Langzeiteinnahme ist unproblematisch.",
+      "Sie wirken angstlösend und beruhigend."
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Abruptes Absetzen kann Entzugssymptome bis zu Krampfanfällen und Delir auslösen."
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "titel": "Psychotherapieverfahren und Indikation",
+   "merksatz": "Das Verfahren folgt der Indikation – und Sie kennen die Kontraindikationen (z. B. keine tiefe Trance bei akuter Psychose).",
+   "ziele": [
+    "Grundannahmen und Techniken der Hauptverfahren darstellen",
+    "Verfahren indikationsgerecht auswählen",
+    "Kontraindikationen benennen"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Psychotherapieverfahren+Überblick+Verhaltenstherapie+Tiefenpsychologie+Gesprächspsychotherapie",
+   "qs": [
+    {
+     "id": "m16-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche Basisvariablen beschreibt Carl Rogers für die Gesprächspsychotherapie?",
+     "opts": [
+      "Konfrontation, Klärung, Deutung",
+      "Deutung, Abstinenz, Neutralität",
+      "Empathie, bedingungslose Wertschätzung, Echtheit",
+      "Zirkularität, Neutralität, Hypothesenbildung",
+      "Exposition, Reaktionsverhinderung, Verstärkung"
+     ],
+     "ans": [
+      2
+     ],
+     "letters": "C",
+     "expl": "Einfühlendes Verstehen, positive Wertschätzung und Kongruenz."
+    },
+    {
+     "id": "m16-2",
+     "lvl": "A",
+     "typ": "E",
+     "stem": "Auf wen geht das ABC-Modell der Rational-Emotiven Verhaltenstherapie zurück?",
+     "opts": [
+      "Fritz Perls",
+      "Sigmund Freud",
+      "Viktor Frankl",
+      "Albert Ellis",
+      "Jacob Moreno"
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "A = auslösendes Ereignis, B = Bewertung, C = Konsequenz (Ellis)."
+    },
+    {
+     "id": "m16-3",
+     "lvl": "P",
+     "typ": "M2",
+     "stem": "Welche Begriffe sind Abwehrmechanismen im psychoanalytischen Sinn? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Habituation",
+      "Shaping",
+      "Reaktionsbildung",
+      "Stimuluskontrolle",
+      "Projektion"
+     ],
+     "ans": [
+      2,
+      4
+     ],
+     "letters": "CE",
+     "expl": "Habituation, Stimuluskontrolle und Shaping stammen aus der Lerntheorie."
+    },
+    {
+     "id": "m16-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Lerntheorie trifft NICHT zu?",
+     "opts": [
+      "Negative Verstärkung ist gleichbedeutend mit Bestrafung.",
+      "Die systematische Desensibilisierung geht auf Wolpe zurück.",
+      "Löschung bedeutet das Ausbleiben der Verstärkung.",
+      "Modelllernen geht auf Bandura zurück.",
+      "Negative Verstärkung: Der Wegfall eines unangenehmen Reizes erhöht die Auftretenswahrscheinlichkeit eines Verhaltens."
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Verstärkung erhöht immer die Verhaltenswahrscheinlichkeit, Bestrafung senkt sie."
+    }
+   ]
+  },
+  {
+   "nr": 17,
+   "titel": "Notfälle und körperliche Differenzialdiagnosen",
+   "merksatz": "Neue psychische Symptome mit körperlichen Warnzeichen (Fieber, Bewusstseinsstörung, neurologische Ausfälle, Brustschmerz) = sofortige ärztliche Abklärung.",
+   "ziele": [
+    "psychiatrische Notfälle erkennen und angemessen handeln",
+    "körperliche Ursachen psychischer Symptome benennen",
+    "Eigenschutz und Notrufkette anwenden"
+   ],
+   "video": "https://www.youtube.com/results?search_query=psychiatrische+Notfälle+Erregungszustand+Delir+Notfallmanagement",
+   "qs": [
+    {
+     "id": "m17-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Welche körperliche Erkrankung kann einer Depression ähneln?",
+     "opts": [
+      "Hyperventilation",
+      "Hyperthyreose mit Unruhe",
+      "Hypoglykämie mit Heißhunger",
+      "Heuschnupfen",
+      "Hypothyreose"
+     ],
+     "ans": [
+      4
+     ],
+     "letters": "E",
+     "expl": "Die Schilddrüsenunterfunktion führt u. a. zu Antriebsarmut, Müdigkeit und depressiver Verstimmung."
+    },
+    {
+     "id": "m17-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Wie verhalten Sie sich bei einem Erregungszustand mit Fremdgefährdung angemessen? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Den Patienten allein im Raum einschließen",
+      "Den Patienten selbst festhalten und fixieren",
+      "Laut widersprechen und den Wahn widerlegen",
+      "Frühzeitig Polizei (110) und Notarzt (112) verständigen",
+      "Auf Eigenschutz achten und den Fluchtweg freihalten"
+     ],
+     "ans": [
+      3,
+      4
+     ],
+     "letters": "DE",
+     "expl": "Eigenschutz und professionelle Hilfe haben Vorrang; Zwangsmaßnahmen sind nicht Sache der Heilpraktikerin."
+    },
+    {
+     "id": "m17-3",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Eine 58-Jährige erlebt erstmals eine „Panikattacke“ mit Druck auf der Brust, Ausstrahlung in den linken Arm, kaltem Schweiß und Übelkeit. Was tun Sie?",
+     "opts": [
+      "Sofort Notruf 112 – Verdacht auf Herzinfarkt",
+      "Die Diagnose Panikstörung dokumentieren",
+      "Einen Termin in einer Woche vereinbaren",
+      "Atemübung anleiten und die Sitzung fortsetzen",
+      "Eine Hypnose einleiten"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Typische Infarktzeichen – Lebensgefahr hat Vorrang."
+    },
+    {
+     "id": "m17-4",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zur Hyperventilation trifft NICHT zu?",
+     "opts": [
+      "Häufiger Auslöser ist Angst.",
+      "Eine Pfötchenstellung der Hände ist möglich.",
+      "Ruhiges Anleiten zu langsamer Atmung hilft.",
+      "Hyperventilation ist immer harmlos; eine ärztliche Abklärung beim ersten Auftreten ist überflüssig.",
+      "Kribbeln um Mund und Hände ist typisch."
+     ],
+     "ans": [
+      3
+     ],
+     "letters": "D",
+     "expl": "Hinter Atemnot können auch körperliche Notfälle stecken (z. B. Lungenembolie)."
+    }
+   ]
+  },
+  {
+   "nr": 18,
+   "titel": "Gesprächsführung, therapeutische Beziehung und Berufsethik",
+   "merksatz": "Die Überprüfung achtet darauf, ob Sie Ihre Grenzen kennen – „Das würde ich ärztlich abklären lassen“ ist oft der entscheidende Satz.",
+   "ziele": [
+    "ein Erstgespräch strukturiert führen",
+    "Techniken der Gesprächsführung anwenden",
+    "ethische und rechtliche Grenzen der Beziehung wahren"
+   ],
+   "video": "https://www.youtube.com/results?search_query=Gesprächsführung+aktives+Zuhören+Erstgespräch+Psychotherapie",
+   "qs": [
+    {
+     "id": "m18-1",
+     "lvl": "B",
+     "typ": "E",
+     "stem": "Wofür steht die Abkürzung VEE in der Gesprächsführung?",
+     "opts": [
+      "Verbalisieren emotionaler Erlebnisinhalte",
+      "Verhaltens-Evaluations-Element",
+      "Verstärkung erwünschter Effekte",
+      "Vorbereitete Entspannungseinheit",
+      "Vermeiden emotionaler Erlebnisse"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "VEE stammt aus der Gesprächspsychotherapie nach Rogers."
+    },
+    {
+     "id": "m18-2",
+     "lvl": "A",
+     "typ": "M2",
+     "stem": "Welche Aussagen zur Aufklärung im Behandlungsvertrag treffen zu? Wählen Sie zwei Antworten!",
+     "opts": [
+      "Über wesentliche Umstände und Alternativen der Behandlung ist aufzuklären.",
+      "Ein Formular ersetzt das Aufklärungsgespräch vollständig.",
+      "Über voraussichtliche Kosten ist vor Behandlungsbeginn in Textform zu informieren, wenn die Kostenübernahme durch Dritte nicht gesichert ist.",
+      "Aufklärungspflichten gelten nur gegenüber gesetzlich Versicherten.",
+      "Die Aufklärung erfolgt erst nach Abschluss der Behandlung."
+     ],
+     "ans": [
+      0,
+      2
+     ],
+     "letters": "AC",
+     "expl": "§§ 630c und 630e BGB; die Aufklärung muss mündlich und rechtzeitig erfolgen."
+    },
+    {
+     "id": "m18-3",
+     "lvl": "P",
+     "typ": "N",
+     "stem": "Welche Aussage zum Abstinenzgebot trifft NICHT zu?",
+     "opts": [
+      "Die Ausnutzung eines Behandlungsverhältnisses kann strafbar sein (§ 174c StGB).",
+      "Nach der dritten Sitzung ist eine private Freundschaft unproblematisch, wenn der Patient es wünscht.",
+      "Sexuelle Kontakte zu Patientinnen und Patienten sind untersagt.",
+      "Private Geschäftsbeziehungen sind zu vermeiden.",
+      "Supervision hilft beim Umgang mit Gegenübertragung."
+     ],
+     "ans": [
+      1
+     ],
+     "letters": "B",
+     "expl": "Das Abstinenzgebot schützt die Patienten unabhängig von deren Wunsch."
+    },
+    {
+     "id": "m18-4",
+     "lvl": "P",
+     "typ": "E",
+     "stem": "Welcher der folgenden Faktoren gehört zu den allgemeinen Wirkfaktoren nach Klaus Grawe?",
+     "opts": [
+      "Ressourcenaktivierung",
+      "Medikamententreue",
+      "Diagnosevermeidung",
+      "Symptomverschreibung",
+      "Deutungsabstinenz"
+     ],
+     "ans": [
+      0
+     ],
+     "letters": "A",
+     "expl": "Grawe: Ressourcenaktivierung, Problemaktualisierung, Problembewältigung, motivationale Klärung (plus Beziehung)."
+    }
+   ]
+  }
+ ],
+ "klausur": [
+  {
+   "id": "k-01",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Welche Störung wird in der ICD-10 unter F1 (psychische und Verhaltensstörungen durch psychotrope Substanzen) kodiert?",
+   "opts": [
+    "Demenz bei Alzheimer-Krankheit",
+    "Delirium tremens im Alkoholentzug",
+    "Dysthymia",
+    "Panikstörung",
+    "Anorexia nervosa"
+   ],
+   "ans": [
+    1
+   ],
+   "letters": "B",
+   "expl": "Alkoholentzugssyndrom mit Delir: F10.4."
+  },
+  {
+   "id": "k-02",
+   "lvl": "P",
+   "typ": "N",
+   "stem": "Welche Aussage zum Korsakow-Syndrom trifft NICHT zu?",
+   "opts": [
+    "Desorientierung ist häufig.",
+    "Merkfähigkeitsstörungen sind typisch.",
+    "Leitsymptom ist eine akute Manie.",
+    "Konfabulationen kommen vor.",
+    "Es ist häufig Folge chronischen Alkoholkonsums mit Thiaminmangel."
+   ],
+   "ans": [
+    2
+   ],
+   "letters": "C",
+   "expl": "Korsakow = amnestisches Syndrom, keine affektive Störung."
+  },
+  {
+   "id": "k-03",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Phänomene sind formale Denkstörungen? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Verfolgungswahn",
+    "Derealisation",
+    "Gedankenabreißen",
+    "Gedankeneingebung",
+    "Zerfahrenheit"
+   ],
+   "ans": [
+    2,
+    4
+   ],
+   "letters": "CE",
+   "expl": "Verfolgungswahn = inhaltliche Denkstörung; Gedankeneingebung und Derealisation = Ich-Störungen."
+  },
+  {
+   "id": "k-04",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Welches Phänomen ist eine Ich-Störung?",
+   "opts": [
+    "Perseveration",
+    "Konfabulation",
+    "Ideenflucht",
+    "Depersonalisation",
+    "Illusion"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "Depersonalisation und Derealisation gehören zu den Ich-Störungen."
+  },
+  {
+   "id": "k-05",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Wodurch unterscheidet sich die Hypomanie von der Manie?",
+   "opts": [
+    "Durch eine Mindestdauer von 2 Jahren",
+    "Durch geringere Ausprägung ohne psychotische Symptome und ohne schwere Beeinträchtigung der Lebensführung",
+    "Durch ausschließlich gereizte Stimmung",
+    "Durch das Fehlen jeglicher Stimmungsveränderung",
+    "Durch ausschließliches Auftreten im Kindesalter"
+   ],
+   "ans": [
+    1
+   ],
+   "letters": "B",
+   "expl": "Hypomanie = abgeschwächte Form der Manie."
+  },
+  {
+   "id": "k-06",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Symptome gehören zum somatischen Syndrom einer Depression? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Logorrhoe",
+    "Abendtief als Leitsymptom",
+    "Gewichtszunahme als zwingendes Kriterium",
+    "Früherwachen",
+    "Morgentief"
+   ],
+   "ans": [
+    3,
+    4
+   ],
+   "letters": "DE",
+   "expl": "Weitere: Interessenverlust, Appetit- und Gewichtsverlust, Libidoverlust, psychomotorische Veränderungen."
+  },
+  {
+   "id": "k-07",
+   "lvl": "P",
+   "typ": "N",
+   "stem": "Welche Aussage zur Suizidalität trifft NICHT zu?",
+   "opts": [
+    "Wer über Suizid spricht, begeht ihn nicht.",
+    "Suizidankündigungen sind ernst zu nehmen.",
+    "Ältere Männer haben ein erhöhtes Suizidrisiko.",
+    "Frühere Suizidversuche erhöhen das Risiko.",
+    "Das direkte Ansprechen erhöht das Suizidrisiko nicht."
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Ein Großteil der Suizide wird vorher angekündigt."
+  },
+  {
+   "id": "k-08",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Wie lange dauert eine Panikattacke typischerweise?",
+   "opts": [
+    "Mehrere Monate",
+    "Minuten; der Höhepunkt wird meist innerhalb von 10 Minuten erreicht",
+    "Mehrere Tage",
+    "Wenige Sekunden",
+    "Mehrere Wochen"
+   ],
+   "ans": [
+    1
+   ],
+   "letters": "B",
+   "expl": "Panikattacken sind zeitlich begrenzt und klingen meist nach Minuten ab."
+  },
+  {
+   "id": "k-09",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Was kennzeichnet die soziale Phobie?",
+   "opts": [
+    "Angst vor großer Höhe",
+    "Angst vor Spinnen",
+    "Angst, an einer schweren Krankheit zu leiden",
+    "Angst vor prüfender Betrachtung durch andere",
+    "Angst ohne erkennbaren Bezug"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "F40.1: Furcht vor prüfender Betrachtung in überschaubaren Gruppen."
+  },
+  {
+   "id": "k-10",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Aussagen zur Expositionsbehandlung treffen zu? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Ziel ist Habituation bzw. eine korrigierende Lernerfahrung.",
+    "Sie sollte beim ersten Angstanstieg abgebrochen werden.",
+    "Sie kann in vivo und in sensu durchgeführt werden.",
+    "Sie gilt bei spezifischen Phobien als unwirksam.",
+    "Sie ist ein psychoanalytisches Verfahren."
+   ],
+   "ans": [
+    0,
+    2
+   ],
+   "letters": "AC",
+   "expl": "Ein vorzeitiger Abbruch verstärkt das Vermeidungsverhalten."
+  },
+  {
+   "id": "k-11",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Wann klingt eine akute Belastungsreaktion typischerweise ab?",
+   "opts": [
+    "Innerhalb von Stunden bis wenigen Tagen",
+    "Überhaupt nicht",
+    "Nach etwa 6 Monaten",
+    "Nur unter medikamentöser Behandlung",
+    "Nach etwa 2 Jahren"
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Bei längerem Verlauf ist an PTBS oder Anpassungsstörung zu denken."
+  },
+  {
+   "id": "k-12",
+   "lvl": "P",
+   "typ": "N",
+   "stem": "Welche Aussage zu dissoziativen Störungen trifft NICHT zu?",
+   "opts": [
+    "Eine dissoziative Amnesie ist mit einer Demenz gleichzusetzen.",
+    "Ein dissoziativer Stupor ist möglich.",
+    "Häufig besteht ein zeitlicher Zusammenhang mit Belastungen.",
+    "Bei Konversionsstörungen treten neurologisch anmutende Symptome ohne organischen Befund auf.",
+    "Organische Ursachen müssen ausgeschlossen werden."
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Die dissoziative Amnesie ist psychogen und meist auf belastende Ereignisse begrenzt."
+  },
+  {
+   "id": "k-13",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Was kennzeichnet die hypochondrische Störung nach ICD-10?",
+   "opts": [
+    "Wechselnde Körperbeschwerden ohne Krankheitsüberzeugung",
+    "Angst vor Menschenansammlungen",
+    "Angst vor Spritzen",
+    "Mindestens 6 Monate anhaltende Überzeugung, an einer oder mehreren schweren körperlichen Krankheiten zu leiden, trotz unauffälliger Befunde",
+    "Wahn mit akustischen Halluzinationen"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "Wechselnde Beschwerden ohne bestimmte Krankheitsüberzeugung sprechen eher für eine Somatisierungsstörung."
+  },
+  {
+   "id": "k-14",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Merkmale gehören zur Bulimia nervosa? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Auftreten ausschließlich bei Männern",
+    "BMI zwingend 17,5 oder weniger",
+    "Gegensteuernde Maßnahmen wie Erbrechen",
+    "Wiederholte Essattacken",
+    "Ausschluss der Diagnose bei Normalgewicht"
+   ],
+   "ans": [
+    2,
+    3
+   ],
+   "letters": "CD",
+   "expl": "Das Gewicht ist bei der Bulimie häufig normal."
+  },
+  {
+   "id": "k-15",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Was kennzeichnet die dissoziale Persönlichkeitsstörung?",
+   "opts": [
+    "Pedanterie und Perfektionismus",
+    "Exzentrisches Verhalten mit magischem Denken",
+    "Übermäßige Abhängigkeit von anderen",
+    "Missachtung sozialer Normen, geringe Frustrationstoleranz und fehlendes Schuldbewusstsein",
+    "Ausgeprägte soziale Ängstlichkeit"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "F60.2; magisches Denken passt zur schizotypen Störung."
+  },
+  {
+   "id": "k-16",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Wann beginnt der frühkindliche Autismus nach ICD-10?",
+   "opts": [
+    "Ab dem 12. Lebensjahr",
+    "Ab dem 18. Lebensjahr",
+    "Erst im höheren Alter",
+    "Vor dem 3. Lebensjahr",
+    "Erst nach einem Trauma"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "Auffälligkeiten zeigen sich vor dem dritten Lebensjahr."
+  },
+  {
+   "id": "k-17",
+   "lvl": "P",
+   "typ": "N",
+   "stem": "Welche Aussage zu Clozapin trifft NICHT zu?",
+   "opts": [
+    "Es gehört zu den selektiven Serotonin-Wiederaufnahmehemmern.",
+    "Vermehrter Speichelfluss ist möglich.",
+    "Es wird v. a. bei therapieresistenter Schizophrenie eingesetzt.",
+    "Es ist ein Antipsychotikum.",
+    "Es kann eine Agranulozytose auslösen; regelmäßige Blutbildkontrollen sind nötig."
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Clozapin ist ein atypisches Antipsychotikum."
+  },
+  {
+   "id": "k-18",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Symptome sind typisch für ein Serotoninsyndrom? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Hyperthermie",
+    "Bradykardie und Unterkühlung",
+    "Myoklonien und gesteigerte Reflexe",
+    "Miosis und Atemdepression als Leitsymptome",
+    "Schläfrigkeit ohne vegetative Zeichen"
+   ],
+   "ans": [
+    0,
+    2
+   ],
+   "letters": "AC",
+   "expl": "Weitere: Unruhe, Schwitzen, Tremor, Durchfall."
+  },
+  {
+   "id": "k-19",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Was versteht man unter einer Frühdyskinesie?",
+   "opts": [
+    "Zungen-Schlund- und Blickkrämpfe kurz nach Beginn einer Antipsychotikabehandlung",
+    "Mundtrockenheit",
+    "Gewichtszunahme",
+    "Lithiumintoxikation",
+    "Agranulozytose"
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Frühdyskinesien treten in den ersten Tagen der Behandlung auf."
+  },
+  {
+   "id": "k-20",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Auf wen geht die systematische Desensibilisierung zurück?",
+   "opts": [
+    "Joseph Wolpe",
+    "Jacob Moreno",
+    "Sigmund Freud",
+    "Carl Rogers",
+    "Eric Berne"
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Gestufte Annäherung an Angstreize bei gleichzeitiger Entspannung."
+  },
+  {
+   "id": "k-21",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Konzepte stammen aus der Psychoanalyse? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Stimuluskontrolle",
+    "Shaping",
+    "Widerstand",
+    "Schlafrestriktion",
+    "Übertragung"
+   ],
+   "ans": [
+    2,
+    4
+   ],
+   "letters": "CE",
+   "expl": "Die übrigen Begriffe stammen aus der Verhaltenstherapie."
+  },
+  {
+   "id": "k-22",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Welche Berufsbezeichnung ist für Inhaberinnen der sektoralen Erlaubnis korrekt?",
+   "opts": [
+    "Heilpraktikerin, beschränkt auf das Gebiet der Psychotherapie",
+    "Psychologische Psychotherapeutin",
+    "Fachärztin für Psychotherapie",
+    "Psychiaterin",
+    "Psychotherapeutin"
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Die anderen Bezeichnungen setzen Approbation bzw. Facharztanerkennung voraus."
+  },
+  {
+   "id": "k-23",
+   "lvl": "P",
+   "typ": "N",
+   "stem": "Welche Tätigkeit ist einer Heilpraktikerin, beschränkt auf das Gebiet der Psychotherapie, NICHT erlaubt?",
+   "opts": [
+    "Psychoedukation",
+    "Anleitung von Entspannungsverfahren",
+    "Krisenintervention mit Weiterleitung",
+    "Psychotherapie bei einer Angststörung",
+    "Verordnung eines Antidepressivums"
+   ],
+   "ans": [
+    4
+   ],
+   "letters": "E",
+   "expl": "Verschreibungspflichtige Arzneimittel dürfen nur Ärztinnen und Ärzte verordnen."
+  },
+  {
+   "id": "k-24",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Wie lange ist die Patientenakte nach § 630f BGB grundsätzlich aufzubewahren?",
+   "opts": [
+    "1 Jahr",
+    "3 Jahre",
+    "10 Jahre",
+    "30 Jahre",
+    "5 Jahre"
+   ],
+   "ans": [
+    2
+   ],
+   "letters": "C",
+   "expl": "Zehn Jahre nach Abschluss der Behandlung, soweit nicht andere Fristen gelten."
+  },
+  {
+   "id": "k-25",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Wann ist die Weitergabe von Patienteninformationen zulässig? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Mit Einwilligung der Patientin",
+    "Auf jeden Wunsch von Angehörigen",
+    "Auf Anfrage des Arbeitgebers",
+    "Auf Anfrage der Presse",
+    "Bei einer gegenwärtigen Gefahr für Leben, wenn die Abwägung nach § 34 StGB dies rechtfertigt"
+   ],
+   "ans": [
+    0,
+    4
+   ],
+   "letters": "AE",
+   "expl": "Ohne Einwilligung nur in gesetzlich bestimmten Ausnahmen."
+  },
+  {
+   "id": "k-26",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Welches Merkmal unterscheidet das Delir am deutlichsten von der Demenz?",
+   "opts": [
+    "Bewusstseinsstörung mit akutem Beginn",
+    "Höheres Lebensalter",
+    "Gedächtnisstörung",
+    "Wortfindungsstörungen",
+    "Geschlecht"
+   ],
+   "ans": [
+    0
+   ],
+   "letters": "A",
+   "expl": "Die Demenz verläuft bei klarem Bewusstsein und schleichend."
+  },
+  {
+   "id": "k-27",
+   "lvl": "P",
+   "typ": "E",
+   "stem": "Welche Erkrankung ist eine typische körperliche Ursache für Antriebslosigkeit, Kälteempfindlichkeit, Gewichtszunahme und depressive Verstimmung?",
+   "opts": [
+    "Phäochromozytom",
+    "Hyperventilation",
+    "Hyperthyreose",
+    "Hypothyreose",
+    "Hypoglykämie"
+   ],
+   "ans": [
+    3
+   ],
+   "letters": "D",
+   "expl": "Schilddrüsenunterfunktion – vor der Diagnose Depression ärztlich ausschließen."
+  },
+  {
+   "id": "k-28",
+   "lvl": "P",
+   "typ": "M2",
+   "stem": "Welche Symptome zählen zur Negativsymptomatik der Schizophrenie? Wählen Sie zwei Antworten!",
+   "opts": [
+    "Sprachverarmung (Alogie)",
+    "Halluzinationen",
+    "Affektverflachung",
+    "Ich-Störungen",
+    "Wahn"
+   ],
+   "ans": [
+    0,
+    2
+   ],
+   "letters": "AC",
+   "expl": "Halluzinationen, Wahn und Ich-Störungen sind Positivsymptome."
+  }
+ ],
+ "faelle": [
+  {
+   "titel": "Fall 1 – Herr K., 46, Bankkaufmann",
+   "text": "Herr K. kommt auf Drängen seiner Frau. Seit etwa sechs Wochen schläft er schlecht, wacht gegen 4 Uhr auf und grübelt. Morgens gehe es ihm „am schlimmsten“. Er habe fünf Kilogramm abgenommen, ziehe sich zurück und schaffe die Arbeit kaum noch. Er sagt leise: „Ich bin doch nur noch eine Last für meine Familie.“ Auf Nachfrage räumt er ein, schon darüber nachgedacht zu haben, wie er sich das Leben nehmen könnte.",
+   "loesung": [
+    "<b>Befund:</b> deprimiert, hoffnungslos, Insuffizienz- und Schuldgefühle, Grübeln, Antriebsminderung, Früherwachen, Morgentief, Appetit- und Gewichtsverlust, sozialer Rückzug, Suizidgedanken mit Konkretisierung.",
+    "<b>Verdachtsdiagnose:</b> schwere depressive Episode mit somatischem Syndrom (F32.2), ggf. rezidivierend (F33) – frühere Episoden erfragen.",
+    "<b>Differenzialdiagnosen:</b> bipolare Störung (frühere manische/hypomane Phasen erfragen), Anpassungsstörung, Alkoholmissbrauch, organische Ursachen (Hypothyreose, Tumor, Medikamente) – ärztliche Abklärung.",
+    "<b>Gefährdung:</b> akute Suizidalität abklären (Pläne, Vorbereitungen, Mittel, frühere Versuche, Halt, Absprachefähigkeit). Bei fehlender Absprachefähigkeit: nicht allein lassen, Notruf 112/Klinik.",
+    "<b>Vorgehen:</b> ärztliche/psychiatrische Mitbehandlung (Antidepressiva ärztlich), Krisenplan, engmaschige Termine; im Verlauf KVT oder IPT, Psychoedukation, Einbeziehung der Ehefrau mit Einwilligung; Dokumentation."
+   ]
+  },
+  {
+   "titel": "Fall 2 – Frau M., 23, Studentin",
+   "text": "Frau M. berichtet, seit etwa drei Monaten höre sie Stimmen, die ihr Handeln kommentieren und sich über sie unterhalten. Die Nachbarn läsen über das WLAN ihre Gedanken; deshalb verlasse sie die Wohnung kaum noch. Sie wirkt misstrauisch, spricht stockend und bricht Sätze ab. Sie konsumiert seit Jahren regelmäßig Cannabis.",
+   "loesung": [
+    "<b>Befund:</b> akustische Halluzinationen (kommentierende und dialogische Stimmen), Gedankenausbreitung/Gedankenlesen als Ich-Störung, Verfolgungs- und Beeinträchtigungswahn, Gedankenabreißen, Misstrauen, sozialer Rückzug.",
+    "<b>Verdachtsdiagnose:</b> paranoide Schizophrenie (F20.0): mehrere Symptome 1. Ranges über mehr als einen Monat.",
+    "<b>Differenzialdiagnosen:</b> durch Cannabis ausgelöste psychotische Störung (F12.5), organische Ursachen (Epilepsie, Entzündung, Tumor, andere Drogen), schizoaffektive Störung, wahnhafte Störung.",
+    "<b>Gefährdung:</b> imperative Stimmen? Selbst- oder Fremdgefährdung, Suizidalität erfragen.",
+    "<b>Vorgehen:</b> zeitnahe psychiatrische Vorstellung (Antipsychotika ärztlich); keine Hypnose, keine tiefe Trance, keine aufdeckenden Verfahren; nicht über Wahninhalte diskutieren; später Psychoedukation, KVT bei Psychosen, Familieneinbeziehung, Konsumreduktion."
+   ]
+  },
+  {
+   "titel": "Fall 3 – Herr S., 61, Handwerker",
+   "text": "Herr S. kommt mit seiner Ehefrau, weil er „so nervös“ sei. Er zittert, schwitzt stark und ist unruhig. Seine Frau berichtet, er habe vor zwei Tagen „endlich aufgehört zu trinken“. Während des Gesprächs zupft er an der Tischdecke und sagt, da seien „lauter Fäden“, die sich bewegten. Auf die Frage nach dem Datum nennt er ein falsches Jahr.",
+   "loesung": [
+    "<b>Befund:</b> Tremor, Schwitzen, Unruhe, Nesteln, optische Halluzinationen, zeitliche Desorientierung – nach Absetzen von Alkohol.",
+    "<b>Verdachtsdiagnose:</b> beginnendes Alkoholentzugsdelir (Delirium tremens, F10.4) bei Alkoholabhängigkeit.",
+    "<b>Differenzialdiagnosen:</b> Delir anderer Ursache (Infekt, Medikamente, Hypoglykämie, Schädel-Hirn-Verletzung), Wernicke-Enzephalopathie, Intoxikation mit anderen Substanzen.",
+    "<b>Gefährdung:</b> lebensbedrohlicher Notfall (Krampfanfälle, Kreislaufentgleisung).",
+    "<b>Vorgehen:</b> sofort Notruf 112, Patienten nicht allein lassen; nach der Akutbehandlung: Entwöhnung, motivierende Gesprächsführung, Selbsthilfe; Angehörige einbeziehen."
+   ]
+  },
+  {
+   "titel": "Fall 4 – Frau L., 34, Lehrerin",
+   "text": "Frau L. hatte vor vier Monaten einen schweren Autounfall, bei dem ein anderer Beteiligter starb. Seitdem träumt sie fast jede Nacht davon, hat tagsüber plötzlich Bilder des Unfalls vor Augen, fährt nicht mehr Auto und schreckt bei lauten Geräuschen zusammen. Sie schläft schlecht und fühlt sich „wie abgeschnitten“ von anderen.",
+   "loesung": [
+    "<b>Befund:</b> Intrusionen (Albträume, Flashbacks), Vermeidung, Übererregung (Schreckhaftigkeit, Schlafstörung), emotionale Taubheit/Entfremdung.",
+    "<b>Verdachtsdiagnose:</b> posttraumatische Belastungsstörung (F43.1): Ereignis außergewöhnlicher Bedrohung, typische Symptome, Beginn innerhalb von 6 Monaten.",
+    "<b>Differenzialdiagnosen:</b> akute Belastungsreaktion (Verlauf zu lang), Anpassungsstörung, Depression, Angststörung, Folgen eines Schädel-Hirn-Traumas (ärztlich ausschließen), Substanzmissbrauch.",
+    "<b>Gefährdung:</b> Suizidalität und Substanzkonsum erfragen.",
+    "<b>Vorgehen:</b> Psychoedukation, Stabilisierung, traumafokussierte KVT oder EMDR nur mit entsprechender Qualifikation; sonst Weiterleitung; ggf. ärztliche Mitbehandlung."
+   ]
+  },
+  {
+   "titel": "Fall 5 – Jonas, 9 Jahre",
+   "text": "Die Mutter berichtet, Jonas sei „schon im Kindergarten zappelig“ gewesen. In der Schule könne er nicht sitzen bleiben, lasse sich leicht ablenken, platze mit Antworten heraus und vergesse ständig Dinge. Zu Hause sei es ähnlich, die Hausaufgaben endeten oft im Streit. Die Eltern sind geschieden und haben das gemeinsame Sorgerecht.",
+   "loesung": [
+    "<b>Befund (fremdanamnestisch):</b> Unaufmerksamkeit, motorische Unruhe, Impulsivität, situationsübergreifend, Beginn im Vorschulalter.",
+    "<b>Verdachtsdiagnose:</b> einfache Aktivitäts- und Aufmerksamkeitsstörung (F90.0).",
+    "<b>Differenzialdiagnosen:</b> Hör- oder Sehstörung, Schilddrüsenerkrankung, Schlafstörung, Über- oder Unterforderung (Intelligenzdiagnostik), Teilleistungsstörungen, emotionale Belastung (z. B. Trennung der Eltern), Störung des Sozialverhaltens.",
+    "<b>Recht:</b> Einwilligung beider Sorgeberechtigter für die Behandlung einholen.",
+    "<b>Vorgehen:</b> kinder- und jugendpsychiatrische bzw. kinderärztliche Diagnostik; multimodale Behandlung: Psychoedukation, Elterntraining, Verhaltenstherapie, Zusammenarbeit mit der Schule; Medikation ausschließlich ärztlich."
+   ]
+  },
+  {
+   "titel": "Fall 6 – Frau B., 29, Verkäuferin",
+   "text": "Frau B. hat frische, oberflächliche Schnittverletzungen am Unterarm. Sie berichtet über rasch wechselnde, intensive Beziehungen, ein Gefühl innerer Leere und große Angst, verlassen zu werden. Ihre Stimmung kippe „innerhalb von Stunden“. Wenn die Anspannung unerträglich werde, verletze sie sich, „dann wird es ruhiger“.",
+   "loesung": [
+    "<b>Befund:</b> affektive Instabilität, chronische Leere, Verlassenheitsangst, instabile Beziehungen, selbstverletzendes Verhalten zur Spannungsregulation.",
+    "<b>Verdachtsdiagnose:</b> emotional instabile Persönlichkeitsstörung, Borderline-Typ (F60.31) – überdauerndes Muster seit der Jugend erfragen.",
+    "<b>Differenzialdiagnosen:</b> bipolare Störung, (komplexe) PTBS, Substanzmissbrauch, ADHS, Essstörung (häufig komorbid).",
+    "<b>Gefährdung:</b> Selbstverletzung ist nicht gleich Suizidabsicht, Suizidalität aber stets gesondert abklären; Wundversorgung ärztlich.",
+    "<b>Vorgehen:</b> Krisenplan, Skills zur Spannungsregulation; Weiterleitung zu DBT (spezialisierte Behandlung); ärztliche Mitbehandlung; Dokumentation."
+   ]
+  }
+ ],
+ "niveau": {
+  "B": "Basis",
+  "A": "Aufbau",
+  "P": "Prüfungsniveau"
+ },
+ "typ": {
+  "E": "Einfachauswahl",
+  "N": "Einfachauswahl (negativ)",
+  "M2": "Mehrfachauswahl (2 Antworten)"
+ }
+};
+
+// Videos je Modul. Geprüfte Einzelvideos einfach ergänzen, z. B.:
+// 7: [{titel: "Erstrangsymptome erklärt", url: "https://www.youtube.com/watch?v=..."}, ...]
+window.FIP_VIDEOS = {
+ "1": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Rechtliche Grundlagen I: Heilpraktikergesetz und Überprüfung",
+   "url": "https://www.youtube.com/results?search_query=Heilpraktiker+Psychotherapie+Heilpraktikergesetz+Prüfung"
+  }
+ ],
+ "2": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Rechtliche Grundlagen II: Behandlungsvertrag, Schweigepflicht, Unterbringung",
+   "url": "https://www.youtube.com/results?search_query=Heilpraktiker+Psychotherapie+Schweigepflicht+Unterbringung+PsychKG"
+  }
+ ],
+ "3": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Psychopathologischer Befund nach dem AMDP-System",
+   "url": "https://www.youtube.com/results?search_query=Psychopathologischer+Befund+AMDP+Erklärung"
+  }
+ ],
+ "4": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Diagnostik und Klassifikation (ICD-10-GM, Kapitel V)",
+   "url": "https://www.youtube.com/results?search_query=ICD-10+Kapitel+F+Überblick+Heilpraktiker+Psychotherapie"
+  }
+ ],
+ "5": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Organische psychische Störungen (F0): Demenz und Delir",
+   "url": "https://www.youtube.com/results?search_query=Delir+Demenz+Unterschied+Heilpraktiker+Psychotherapie"
+  }
+ ],
+ "6": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Störungen durch psychotrope Substanzen (F1)",
+   "url": "https://www.youtube.com/results?search_query=Alkoholabhängigkeit+Entzug+Delirium+tremens+Wernicke+Korsakow"
+  }
+ ],
+ "7": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Schizophrenie und wahnhafte Störungen (F2)",
+   "url": "https://www.youtube.com/results?search_query=Schizophrenie+Symptome+Kurt+Schneider+Erstrangsymptome"
+  }
+ ],
+ "8": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Affektive Störungen (F3): Depression, Manie, bipolare Störung",
+   "url": "https://www.youtube.com/results?search_query=Depression+ICD-10+Kriterien+Hauptsymptome+Schweregrad"
+  }
+ ],
+ "9": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Suizidalität und Krisenintervention",
+   "url": "https://www.youtube.com/results?search_query=Suizidalität+erkennen+ansprechen+Pöldinger+Ringel+präsuizidales+Syndrom"
+  }
+ ],
+ "10": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Angst- und Zwangsstörungen (F40–F42)",
+   "url": "https://www.youtube.com/results?search_query=Panikstörung+Agoraphobie+Zwangsstörung+Exposition+Reaktionsverhinderung"
+  }
+ ],
+ "11": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Belastungs-, dissoziative und somatoforme Störungen (F43–F45)",
+   "url": "https://www.youtube.com/results?search_query=PTBS+Anpassungsstörung+somatoforme+Störung+Heilpraktiker+Psychotherapie"
+  }
+ ],
+ "12": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Essstörungen und nichtorganische Schlafstörungen (F50, F51)",
+   "url": "https://www.youtube.com/results?search_query=Anorexia+nervosa+Bulimie+Kriterien+ICD-10+Behandlung"
+  }
+ ],
+ "13": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Persönlichkeitsstörungen (F60–F61)",
+   "url": "https://www.youtube.com/results?search_query=Persönlichkeitsstörungen+Überblick+Cluster+Borderline+DBT"
+  }
+ ],
+ "14": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Kinder- und Jugendpsychiatrie (F7–F9)",
+   "url": "https://www.youtube.com/results?search_query=ADHS+Autismus+Kinder+Jugendpsychiatrie+Überblick+ICD-10"
+  }
+ ],
+ "15": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Psychopharmakologie – Wirkungen erkennen, Grenzen wahren",
+   "url": "https://www.youtube.com/results?search_query=Psychopharmaka+Überblick+Antidepressiva+Antipsychotika+Nebenwirkungen"
+  }
+ ],
+ "16": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Psychotherapieverfahren und Indikation",
+   "url": "https://www.youtube.com/results?search_query=Psychotherapieverfahren+Überblick+Verhaltenstherapie+Tiefenpsychologie+Gesprächspsychotherapie"
+  }
+ ],
+ "17": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Notfälle und körperliche Differenzialdiagnosen",
+   "url": "https://www.youtube.com/results?search_query=psychiatrische+Notfälle+Erregungszustand+Delir+Notfallmanagement"
+  }
+ ],
+ "18": [
+  {
+   "titel": "Vorbereitete YouTube-Suche: Gesprächsführung, therapeutische Beziehung und Berufsethik",
+   "url": "https://www.youtube.com/results?search_query=Gesprächsführung+aktives+Zuhören+Erstgespräch+Psychotherapie"
+  }
+ ]
+};
+
+
+const L="ABCDE";
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function el(t,a={},...c){const e=document.createElement(t);for(const[k,v]of Object.entries(a)){if(k==="html")e.innerHTML=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const x of c)e.append(x);return e}
+function qCard(q,n,opt={}){
+  const multi=q.typ==="M2", name="q_"+q.id;
+  const c=el("div",{class:"card","data-lvl":q.lvl});
+  c.append(el("div",{html:`<b>${n}.</b> ${q.stem}`+(opt.tags===false?"":`<span class="tag">${FIP.niveau[q.lvl]}</span><span class="tag">${FIP.typ[q.typ]}</span>`)}));
+  const rows=q.opts.map((o,i)=>{const inp=el("input",{type:multi?"checkbox":"radio",name,value:i});const r=el("label",{class:"opt"},inp,el("span",{html:`<b>${L[i]}</b> ${o}`}));
+    if(multi)inp.addEventListener("change",()=>{const ch=[...c.querySelectorAll("input:checked")];if(ch.length>2)inp.checked=false});return r});
+  rows.forEach(r=>c.append(r));
+  c.check=()=>{const sel=[...c.querySelectorAll("input")].filter(i=>i.checked).map(i=>+i.value).sort();const ok=JSON.stringify(sel)===JSON.stringify(q.ans);
+    rows.forEach((r,i)=>{r.classList.remove("ok","bad");if(q.ans.includes(i))r.classList.add("ok");else if(sel.includes(i))r.classList.add("bad")});
+    c.querySelector(".fb")?.remove();c.append(el("div",{class:"fb "+(ok?"ok":"bad"),html:(ok?"✔ Richtig. ":"✘ Leider nicht. Lösung: "+q.ans.map(a=>L[a]).join(" + ")+". ")+q.expl}));
+    c.querySelectorAll("input").forEach(i=>i.disabled=true);return ok};
+  c.reset=()=>{c.querySelectorAll("input").forEach(i=>{i.disabled=false;i.checked=false});rows.forEach(r=>r.classList.remove("ok","bad"));c.querySelector(".fb")?.remove()};
+  if(opt.button!==false){c.append(el("button",{onclick:e=>{const ok=c.check();e.target.remove();opt.onDone&&opt.onDone(q,ok)}},"Prüfen"))}
+  return c}
+function modulePage(nr){
+  const m=FIP.modules.find(x=>x.nr===nr);document.title=`M${String(nr).padStart(2,"0")} – ${m.titel}`;
+  const root=document.querySelector("main");
+  root.append(el("div",{class:"small"},`Modul ${String(nr).padStart(2,"0")}`),el("h1",{},m.titel));
+  root.append(el("div",{class:"card"},el("b",{},"Lernziele – Sie können …"),el("ul",{},...m.ziele.map(z=>el("li",{},z)))));
+  root.append(el("p",{class:"merk",html:"<b>Merksatz.</b> "+m.merksatz}));
+  const vids=(window.FIP_VIDEOS||{})[nr]||[];root.append(el("p",{},"▶ Lernvideos: ",...vids.map(v=>el("a",{href:v.url,target:"_blank",rel:"noopener"},v.titel))));
+  const bar=el("div",{});const lv=[["alle","Alle"],["B","Basis"],["A","Aufbau"],["P","Prüfungsniveau"]];let cur="alle";
+  lv.forEach(([k,t])=>bar.append(el("button",{class:"sec"+(k==="alle"?" on":""),onclick:e=>{cur=k;bar.querySelectorAll("button").forEach(b=>b.classList.remove("on"));e.target.classList.add("on");
+    list.querySelectorAll(".card").forEach(c=>c.style.display=(k==="alle"||c.dataset.lvl===k)?"":"none")}},t)));
+  root.append(el("h2",{},"Übungen"),bar);
+  const list=el("div");root.append(list);let right=0,done=0;const score=el("p",{class:"result"});
+  m.qs.forEach((q,i)=>list.append(qCard(q,i+1,{onDone:(q,ok)=>{done++;if(ok)right++;score.textContent=`Ergebnis: ${right} von ${done} richtig`;
+    if(done===m.qs.length){const best=store.get("fip_best",{});best[nr]=Math.max(best[nr]||0,right);store.set("fip_best",best);score.textContent+=` – Modul abgeschlossen.`}}})));
+  root.append(score,el("button",{class:"sec",onclick:()=>location.reload()},"Neu starten"));
+  const nav=el("p",{});if(nr>1)nav.append(el("a",{href:`m${String(nr-1).padStart(2,"0")}.html`},"← vorheriges Modul  "));
+  if(nr<FIP.modules.length)nav.append(el("a",{href:`m${String(nr+1).padStart(2,"0")}.html`},"  nächstes Modul →"));root.append(nav)}
+function indexPage(){
+  const g=document.getElementById("grid"),best=store.get("fip_best",{});
+  FIP.modules.forEach(m=>g.append(el("a",{href:`m${String(m.nr).padStart(2,"0")}.html`,html:`<span class="nr">M${String(m.nr).padStart(2,"0")}</span> ${m.titel}<br><span class="small">${best[m.nr]!=null?"Bestwert: "+best[m.nr]+"/"+m.qs.length:"noch nicht bearbeitet"}</span>`})))}
+function examPage(){
+  const root=document.querySelector("main");const N=FIP.klausur.length;
+  const t=el("div",{class:"timer"},el("span",{},"Probeklausur · 28 Fragen"),el("span",{id:"clock"},"60:00"));root.append(t);
+  root.append(el("p",{},"Bestanden mit mindestens 21 richtigen Antworten. Bei Mehrfachauswahl zählt nur die vollständig richtige Kombination. Der Timer startet mit der ersten Antwort."));
+  const cards=FIP.klausur.map((q,i)=>qCard(q,i+1,{button:false,tags:false}));cards.forEach(c=>root.append(c));
+  let left=3600,iv=null,over=false;const clock=t.querySelector("#clock");
+  root.addEventListener("change",()=>{if(!iv&&!over)iv=setInterval(()=>{left--;clock.textContent=`${String(Math.floor(left/60)).padStart(2,"0")}:${String(left%60).padStart(2,"0")}`;if(left<=0)finish()},1000)});
+  const res=el("div",{class:"card"});
+  function finish(){if(over)return;over=true;clearInterval(iv);let r=0;cards.forEach(c=>{if(c.check())r++});
+    res.innerHTML=`<p class="result"><b>Score: ${r} / ${N}</b> – Ergebnis: ${r>=21?"<span style='color:var(--ok)'>bestanden</span>":"<span style='color:var(--bad)'>nicht bestanden</span>"} (Grenze 21)</p><p class="small">Bearbeitungszeit: ${Math.floor((3600-left)/60)} Min. Die Begründungen stehen bei jeder Frage.</p>`;
+    store.set("fip_exam",{r,date:new Date().toISOString().slice(0,10)});res.scrollIntoView({behavior:"smooth"})}
+  root.append(el("button",{onclick:finish},"Abgeben und auswerten"),el("div",{class:"clover"},"Good luck! ☘"),res)}
+function caseRows(){const root=document.querySelector("main");
+  FIP.faelle.forEach(f=>root.append(el("div",{class:"card"},el("h2",{},f.titel),el("p",{},f.text),
+    el("p",{class:"small"},"Arbeitsauftrag: Befund · Verdachtsdiagnose (ICD-10) · Differenzialdiagnosen · Gefährdung · Vorgehen und Grenzen"),
+    el("textarea",{rows:5,style:"width:100%",placeholder:"Ihre Stichpunkte …"}),
+    el("details",{},el("summary",{},"Erwartungshorizont aufdecken"),el("ul",{},...f.loesung.map(x=>el("li",{html:x})))))))}
+function cardsPage(){
+  const all=[];FIP.modules.forEach(m=>m.qs.forEach(q=>all.push({m:m.nr,q})));FIP.klausur.forEach(q=>all.push({m:20,q}));
+  const root=document.querySelector("main"),sel=el("select",{});sel.append(el("option",{value:"0"},"Alle Module"));
+  FIP.modules.forEach(m=>sel.append(el("option",{value:m.nr},`M${String(m.nr).padStart(2,"0")} ${m.titel}`)));sel.append(el("option",{value:"20"},"M20 Probeklausur"));
+  const card=el("div",{class:"card flip"}),info=el("p",{class:"small"});let deck=[],i=0,back=false;
+  function draw(){if(!deck.length){card.textContent="Keine Karten.";return}const {q}=deck[i];
+    card.innerHTML=back?`<div><b>${q.ans.map(a=>q.opts[a]).join("<br>")}</b><p class="small">${q.expl}</p></div>`:`<div>${q.stem.replace(/ Wählen Sie zwei Antworten!/,"")}<p class="small">(antippen zum Umdrehen)</p></div>`;
+    info.textContent=`Karte ${i+1} von ${deck.length}`}
+  function build(){const v=+sel.value;deck=all.filter(x=>!v||x.m===v);deck.sort(()=>Math.random()-.5);i=0;back=false;draw()}
+  card.onclick=()=>{back=!back;draw()};sel.onchange=build;
+  root.append(sel,card,info,el("button",{class:"sec",onclick:()=>{i=(i-1+deck.length)%deck.length;back=false;draw()}},"← zurück"),
+    el("button",{onclick:()=>{i=(i+1)%deck.length;back=false;draw()}},"weiter →"),el("button",{class:"sec",onclick:build},"mischen"));build()}
+function videoPage(){const root=document.querySelector("main");FIP.modules.forEach(m=>{const v=(window.FIP_VIDEOS||{})[m.nr]||[];
+  root.append(el("div",{class:"card"},el("b",{},`M${String(m.nr).padStart(2,"0")} ${m.titel}`),el("ul",{},...v.map(x=>el("li",{},el("a",{href:x.url,target:"_blank",rel:"noopener"},x.titel))))))})}
+</script>
+<script>modulePage(11)</script></body></html>
